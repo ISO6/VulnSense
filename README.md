@@ -16,17 +16,17 @@
 
 ### 1. 安装依赖
 ```bash
-git clone https://github.com/YourUsername/VulnSense.git
+git clone https://github.com/ISO6/VulnSense.git
 cd VulnSense
 pip install -r requirements.txt
 ```
 
 ### 2. 测试案例
 ```
-# 扫描dvwa（只扫描SQL注入，一次性扫描整个文件大模型会因为高并发而报错）
+# 扫描./tests/demo_vuln.php
 
-# -d 指定 DVWA 的 SQL 注入目录
-# -e 指定只扫描 .php 文件
+# -d 指定扫描目录
+# -e 指定扫描文件的类型(.py、.java、,php)
 # -o 指定报告输出位置
 python main.py -d ./tests/demo_vuln.php -e .php -o reports/demo_report.json
 ```
